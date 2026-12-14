@@ -31,6 +31,8 @@ extern "C" {
 #define LORA_MISO (5)
 #define LORA_MOSI (6)
 #define LORA_CS (7)
+#define LORA_RXEN RADIOLIB_NC
+#define LORA_TXEN RADIOLIB_NC
 
 #define SX126X_CS LORA_CS
 #define SX126X_DIO1 LORA_DIO1
@@ -38,6 +40,7 @@ extern "C" {
 #define SX126X_RESET LORA_RESET
 #define SX126X_DIO2_AS_RF_SWITCH
 #define SX126X_DIO3_TCXO_VOLTAGE (1.8)
+#define TCXO_OPTIONAL
 
 #ifdef __cplusplus
 }
